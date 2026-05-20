@@ -25,7 +25,7 @@ export default async function Dashboard({ searchParams }) {
   let tipiOzet        = [];
   let haritaVerisi    = [];
   let sezonlarPerTip  = {};
-  let seciliSezon    = null;
+  let seciliSezon    = [];
   let hata = null;
 
   try {
@@ -331,7 +331,7 @@ export default async function Dashboard({ searchParams }) {
                 veriler={grafikVerisi}
                 sezonlar={sezonlar}
                 seciliSezonlar={seciliSezon}
-                magazaTipleri={tipiOzet.map(r => r.magaza_tipi)}
+                magazaTipleri={Array.isArray(tipiOzet) ? tipiOzet.map(r => r.magaza_tipi) : []}
                 seciliMagazaTipleri={params.grafik_tip ? params.grafik_tip.split(',').filter(Boolean) : []}
                 sezonlarPerTip={sezonlarPerTip}
               />
