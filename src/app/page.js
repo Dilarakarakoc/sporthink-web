@@ -17,7 +17,7 @@ export default async function Dashboard({ searchParams }) {
   const cookieStore = await cookies();
   const kritikOran = parseInt(cookieStore.get('kritik_oran')?.value || '60');
 
-  let ozet           = { magaza_sayisi: 0, ort_bulunurluk: 0, kritik_urun: 0, toplam_satis: 0 };
+  let ozet           = { magaza_sayisi: 0, ort_bulunurluk: 0, kritik_urun: 0, toplam_satis: 0, toplam_urun: 0 };
   let tumMagazalar   = [];
   let magazaDetayler = [];
   let sezonlar       = [];
@@ -247,7 +247,7 @@ export default async function Dashboard({ searchParams }) {
     ];
 
     const results     = await Promise.all(sorguListesi);
-    ozet              = results[0].rows[0];
+    ozet              = results[0].rows[0] ?? { magaza_sayisi: 0, ort_bulunurluk: 0, kritik_urun: 0, toplam_satis: 0, toplam_urun: 0 };
     tumMagazalar      = results[1].rows;
     const sezonOffset = seciliMagazalar.length > 0 ? 3 : 2;
     if (seciliMagazalar.length > 0) magazaDetayler = results[2].rows;
