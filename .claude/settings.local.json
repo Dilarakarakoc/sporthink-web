@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(pip show pandas openpyxl psycopg2-binary 2>&1)",
+      "PowerShell(pip install openpyxl psycopg2-binary)"
+    ]
+  }
+}
