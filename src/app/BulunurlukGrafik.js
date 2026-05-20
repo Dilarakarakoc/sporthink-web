@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 
-export default function BulunurlukGrafik({ veriler, sezonlar, seciliSezonlar, magazaTipleri = [], seciliMagazaTipleri = [], sezonlarPerTip = {} }) {
+export default function BulunurlukGrafik({ veriler = [], sezonlar = [], seciliSezonlar = [], magazaTipleri = [], seciliMagazaTipleri = [], sezonlarPerTip = {} }) {
   const router       = useRouter();
   const searchParams = useSearchParams();
 
