@@ -1063,8 +1063,8 @@ export default function TransferClient({ veriler, validPairs, magazaTipleri, sec
                         <col style={{width:'4%'}} />
                         <col style={{width:'5%'}} />
                         <col style={{width:'5.5%'}} />
-                        <col style={{width:'2.5%'}} />
-                        <col style={{width:'8%'}} />
+                        <col style={{width:'4%'}} />
+                        <col style={{width:'5%'}} />
                         <col style={{width:'3%'}} />
                         <col style={{width:'12%'}} />
                         <col style={{width:'3%'}} />
@@ -1360,8 +1360,8 @@ export default function TransferClient({ veriler, validPairs, magazaTipleri, sec
                       <col style={{width:'4%'}} />
                       <col style={{width:'5%'}} />
                       <col style={{width:'5.5%'}} />
-                      <col style={{width:'2.5%'}} />
-                      <col style={{width:'8%'}} />
+                      <col style={{width:'4%'}} />
+                      <col style={{width:'5%'}} />
                       <col style={{width:'3%'}} />
                       <col style={{width:'12%'}} />
                       <col style={{width:'3%'}} />
