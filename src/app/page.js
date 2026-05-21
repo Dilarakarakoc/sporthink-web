@@ -324,8 +324,8 @@ export default async function Dashboard({ searchParams }) {
         )}
 
         {/* Grafikler */}
-        <div className="grid grid-cols-1 xl:grid-cols-2 gap-6 print-section">
-          <div id="pdf-bulunurluk">
+        <div className="grid grid-cols-1 xl:grid-cols-2 gap-6 print-section items-stretch">
+          <div id="pdf-bulunurluk" className="h-full">
             <Suspense fallback={<div className="bg-white rounded-2xl border border-slate-200 shadow-sm h-64 animate-pulse" />}>
               <BulunurlukGrafik
                 veriler={grafikVerisi}
@@ -337,7 +337,7 @@ export default async function Dashboard({ searchParams }) {
               />
             </Suspense>
           </div>
-          <div id="pdf-magaza">
+          <div id="pdf-magaza" className="h-full">
             <MagazaGrafik veriler={tumMagazalar} />
           </div>
         </div>
